@@ -1,2 +1,2 @@
-# (AI [Factory]|Cloud) Inna Box
+# Open Sovereign AI Cloud
 
